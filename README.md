@@ -1,9 +1,9 @@
 # 扬帆云 Yangfanyun 2026 最新官网入口与优惠码指南
 
 👉 **立即访问扬帆云官网**  
-[ml.yfqz1.net 点击注册](https://ml.yfqz1.net/register?code=o60AZIA3)
+[yfynez01.net 点击注册](https://yfynez01.net/register?code=o60AZIA3)
 
-备用地址1：[yf9p8.net](https://yf9p8.net/register?code=o60AZIA3)
+备用地址1：[a02.yfy02.com](https://a02.yfy02.com/register?code=o60AZIA3)
 
 备用地址2：[yangfanhome.com](https://yangfanhome.com/register?code=o60AZIA3)
 
